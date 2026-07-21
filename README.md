@@ -13,9 +13,6 @@ Gerenciador e ativador de sistemas Windows e Office desenvolvido com interface d
 
 <img width="610" height="576" alt="image" src="https://github.com/user-attachments/assets/7492ab55-a75e-44ca-81b6-c2e789b066f3" />
 
-
-*(Nota: Certifique-se de salvar a imagem da tela do sistema dentro de uma pasta chamada `assets` no seu repositório com o nome `menu.png` para que ela seja exibida corretamente).*
-
 ---
 
 ## 🚀 Funcionalidades
